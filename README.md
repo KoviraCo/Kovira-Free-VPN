@@ -8,7 +8,7 @@
 
 کویرا یک برنامه رایگان برای اندروید و ویندوز است. انتخاب سرور را به برنامه بسپارید یا با جستجوی کشور و پروتکل، مسیر دلخواهتان را انتخاب کنید. پینگ نمایش داده شده از ایران اندازه گیری می‌شود و ممکن است با تجربه شما فرق داشته باشد.
 
-[دانلود اندروید ۱.۰.۱۶](https://github.com/Amir777ez/Kovira-Free-VPN/releases/download/android-1.0.16-windows-1.0.8/Kovira-1.0.16.apk) · [دانلود ویندوز ۱.۰.۸](https://github.com/Amir777ez/Kovira-Free-VPN/releases/download/android-1.0.16-windows-1.0.8/Kovira-Windows-1.0.8-x64.zip) · [SHA256](https://github.com/Amir777ez/Kovira-Free-VPN/releases/download/android-1.0.16-windows-1.0.8/SHA256.txt)
+[دانلود اندروید ۱.۰.۱۶](https://github.com/KoviraCo/Kovira-Free-VPN/releases/download/android-1.0.16-windows-1.0.8/Kovira-1.0.16.apk) · [دانلود ویندوز ۱.۰.۸](https://github.com/KoviraCo/Kovira-Free-VPN/releases/download/android-1.0.16-windows-1.0.8/Kovira-Windows-1.0.8-x64.zip) · [SHA256](https://github.com/KoviraCo/Kovira-Free-VPN/releases/download/android-1.0.16-windows-1.0.8/SHA256.txt)
 
 ### تغییرات این نسخه
 
