@@ -8,13 +8,15 @@
 
 کویرا یک برنامه رایگان برای اندروید و ویندوز است. انتخاب سرور را به برنامه بسپارید یا با جستجوی کشور و پروتکل، مسیر دلخواهتان را انتخاب کنید. پینگ نمایش داده شده از ایران اندازه گیری می‌شود و ممکن است با تجربه شما فرق داشته باشد.
 
-[دانلود اندروید ۱.۰.۱۶](https://github.com/KoviraCo/Kovira-Free-VPN/releases/download/android-1.0.16-windows-1.0.8/Kovira-1.0.16.apk) · [دانلود ویندوز ۱.۰.۸](https://github.com/KoviraCo/Kovira-Free-VPN/releases/download/android-1.0.16-windows-1.0.8/Kovira-Windows-1.0.8-x64.zip) · [SHA256](https://github.com/KoviraCo/Kovira-Free-VPN/releases/download/android-1.0.16-windows-1.0.8/SHA256.txt)
+[دانلود اندروید ۱.۰.۱۷](https://github.com/KoviraCo/Kovira-Free-VPN/releases/download/android-1.0.17-windows-1.0.9/Kovira-1.0.17.apk) · [دانلود ویندوز ۱.۰.۹](https://github.com/KoviraCo/Kovira-Free-VPN/releases/download/android-1.0.17-windows-1.0.9/Kovira-Windows-1.0.9-x64.zip) · [SHA256](https://github.com/KoviraCo/Kovira-Free-VPN/releases/download/android-1.0.17-windows-1.0.9/SHA256.txt)
 
 ### تغییرات این نسخه
 
-- طراحی مشکی و نارنجی با کره زمین متحرک و نمایش مسیر اتصال
-- فیلتر سرورها بر اساس پروتکل و نمایش کشور و پینگ در کنار هم
-- نمایش مدت اتصال و وضعیت ارتباط در صفحه اصلی
+- برنامه هنگام باز شدن و هر ۶ ساعت در زمان استفاده، آخرین انتشار پایدار گیت‌هاب را بررسی می‌کند.
+- اگر نسخه جدیدی برای دستگاه شما موجود باشد، دکمه «نسخه جدید» در بالای برنامه ظاهر می‌شود. دانلود و نصب با انتخاب شما انجام می‌شود.
+- اگر گیت‌هاب در دسترس نباشد، بررسی بعدی ۳۰ دقیقه بعد انجام می‌شود و اتصال برنامه مستقل ادامه دارد.
+
+برای دریافت این اعلان‌ها ابتدا همین نسخه یا نسخه جدیدتر را نصب کنید.
 
 ### نصب
 
