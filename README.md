@@ -8,13 +8,13 @@
 
 کویرا یک برنامه رایگان برای اندروید و ویندوز است. انتخاب سرور را به برنامه بسپارید یا با جستجوی کشور و پروتکل، مسیر دلخواهتان را انتخاب کنید. پینگ نمایش داده شده از ایران اندازه گیری می‌شود و ممکن است با تجربه شما فرق داشته باشد.
 
-[دانلود اندروید ۱.۰.۱۸](https://github.com/KoviraCo/Kovira-Free-VPN/releases/download/android-1.0.18-windows-1.0.10/Kovira-1.0.18.apk) · [دانلود ویندوز ۱.۰.۱۰](https://github.com/KoviraCo/Kovira-Free-VPN/releases/download/android-1.0.18-windows-1.0.10/Kovira-Windows-1.0.10-x64.zip) · [SHA256](https://github.com/KoviraCo/Kovira-Free-VPN/releases/download/android-1.0.18-windows-1.0.10/SHA256.txt)
+[دانلود اندروید ۱.۰.۱۹](https://github.com/KoviraCo/Kovira-Free-VPN/releases/download/android-1.0.19-windows-1.0.11/Kovira-1.0.19.apk) · [دانلود ویندوز ۱.۰.۱۱](https://github.com/KoviraCo/Kovira-Free-VPN/releases/download/android-1.0.19-windows-1.0.11/Kovira-Windows-1.0.11-x64.zip) · [SHA256](https://github.com/KoviraCo/Kovira-Free-VPN/releases/download/android-1.0.19-windows-1.0.11/SHA256.txt)
 
 ### تغییرات این نسخه
 
-- نمایش منبع رسمی دانلود پیش از دریافت به‌روزرسانی
-- نمایش مشخصات نسخه در فایل ویندوز و هش ZIP در جزئیات اعلان، در صورت ارائه توسط گیت‌هاب
-- راهنمای اسکن Play Protect در اندروید
+- اگر هر دو مسیر دریافت فهرست در دسترس نباشند، کویرا نشانی جایگزین را از فایل امضاشده در GitHub می‌خواند.
+- اعتبار و امضای فهرست پیش از نمایش سرورها بررسی می‌شود.
+- فایل مسیر عمومی است. برنامه درخواست فهرست و اطلاعات اتصال شما را به گیت‌هاب نمی‌فرستد.
 
 فایل ویندوز امضای دیجیتال ندارد و ممکن است SmartScreen درباره ناشر ناشناس هشدار بدهد. در اندروید اجازه دهید بررسی Play Protect کامل شود. اگر هش فایل با مقدار منتشر شده تفاوت دارد یا ابزار امنیتی تهدیدی گزارش کرده است، فایل را اجرا نکنید.
 
