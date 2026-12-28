@@ -8,13 +8,13 @@
 
 کویرا یک برنامه رایگان برای اندروید و ویندوز است. انتخاب سرور را به برنامه بسپارید یا با جستجوی کشور و پروتکل، مسیر دلخواهتان را انتخاب کنید. پینگ نمایش داده شده از ایران اندازه گیری می‌شود و ممکن است با تجربه شما فرق داشته باشد.
 
-[دانلود اندروید ۱.۰.۱۹](https://github.com/KoviraCo/Kovira-Free-VPN/releases/download/android-1.0.19-windows-1.0.11/Kovira-1.0.19.apk) · [دانلود ویندوز ۱.۰.۱۱](https://github.com/KoviraCo/Kovira-Free-VPN/releases/download/android-1.0.19-windows-1.0.11/Kovira-Windows-1.0.11-x64.zip) · [SHA256](https://github.com/KoviraCo/Kovira-Free-VPN/releases/download/android-1.0.19-windows-1.0.11/SHA256.txt)
+[دانلود اندروید ۱.۰.۲۰](https://github.com/KoviraCo/Kovira-Free-VPN/releases/download/android-1.0.20-windows-1.0.12/Kovira-1.0.20.apk) · [دانلود ویندوز ۱.۰.۱۲](https://github.com/KoviraCo/Kovira-Free-VPN/releases/download/android-1.0.20-windows-1.0.12/Kovira-Windows-1.0.12-x64.zip) · [SHA256](https://github.com/KoviraCo/Kovira-Free-VPN/releases/download/android-1.0.20-windows-1.0.12/SHA256.txt)
 
 ### تغییرات این نسخه
 
-- اگر هر دو مسیر دریافت فهرست در دسترس نباشند، کویرا نشانی جایگزین را از فایل امضاشده در GitHub می‌خواند.
-- اعتبار و امضای فهرست پیش از نمایش سرورها بررسی می‌شود.
-- فایل مسیر عمومی است. برنامه درخواست فهرست و اطلاعات اتصال شما را به گیت‌هاب نمی‌فرستد.
+- اگر مسیرهای اصلی قطع باشند، برنامه فهرست رمزگذاری شده سرورهای رایگان را خودکار از GitHub دریافت و امضای آن را بررسی می کند.
+- فهرست ذخیره شده تا ۳۰ دقیقه از زمان صدور و فقط تا پایان اعتبار آن قابل استفاده است.
+- بررسی دوباره اتصال پیش از تغییر خودکار مسیر به کاهش قطع و وصل کمک می کند.
 
 فایل ویندوز امضای دیجیتال ندارد و ممکن است SmartScreen درباره ناشر ناشناس هشدار بدهد. در اندروید اجازه دهید بررسی Play Protect کامل شود. اگر هش فایل با مقدار منتشر شده تفاوت دارد یا ابزار امنیتی تهدیدی گزارش کرده است، فایل را اجرا نکنید.
 
